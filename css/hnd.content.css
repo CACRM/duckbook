@@ -71,9 +71,9 @@ span.rvts13
 }
 span.rvts14
 {
- font-size: 14pt;
- font-style: italic;
+ font-size: 13pt;
  font-weight: bold;
+ text-transform: uppercase;
 }
 span.rvts15
 {
@@ -253,164 +253,166 @@ a.rvts47, span.rvts47
 }
 span.rvts48
 {
+ font-size: 14pt;
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts49
+{
  font-size: 11pt;
  color: #000000;
 }
-span.rvts49
+span.rvts50
 {
  font-size: 11pt;
  font-weight: bold;
  color: #ffffff;
  background-color: #00b050;
 }
-a.rvts50, span.rvts50
+a.rvts51, span.rvts51
 {
  font-size: 11pt;
  font-weight: bold;
  color: #0000ff;
  text-decoration: underline;
 }
-span.rvts51
-{
- font-size: 11pt;
- font-style: italic;
-}
 span.rvts52
 {
  font-size: 11pt;
  font-style: italic;
- font-weight: bold;
 }
 span.rvts53
 {
  font-size: 11pt;
+ font-style: italic;
  font-weight: bold;
 }
 span.rvts54
 {
  font-size: 11pt;
- font-family: 'Arial Unicode MS', 'Arial', 'Helvetica', sans-serif;
  font-weight: bold;
 }
 span.rvts55
 {
  font-size: 11pt;
+ font-family: 'Arial Unicode MS', 'Arial', 'Helvetica', sans-serif;
+ font-weight: bold;
 }
 span.rvts56
+{
+ font-size: 11pt;
+}
+span.rvts57
 {
  font-weight: bold;
  text-decoration: underline;
 }
-span.rvts57
+span.rvts58
 {
  font-size: 11pt;
  background-color: #ffff00;
 }
-span.rvts58
+span.rvts59
 {
  font-size: 11pt;
  color: #ff0000;
 }
-a.rvts59, span.rvts59
+a.rvts60, span.rvts60
 {
  font-size: 11pt;
  font-weight: bold;
  color: #17385f;
  text-decoration: none;
 }
-span.rvts60
+span.rvts61
 {
  font-style: italic;
  font-weight: bold;
 }
-span.rvts61
+span.rvts62
 {
  font-style: italic;
 }
-a.rvts62, span.rvts62
+a.rvts63, span.rvts63
 {
  font-size: 11pt;
  font-weight: bold;
  text-decoration: none;
 }
-span.rvts63
+span.rvts64
 {
  font-size: 11pt;
  font-style: italic;
  background-color: #cdffcd;
 }
-span.rvts64
+span.rvts65
 {
  font-size: 11pt;
  background-color: #cdffcd;
 }
-a.rvts65, span.rvts65
+a.rvts66, span.rvts66
 {
  font-size: 11pt;
  font-weight: bold;
  color: #254162;
  text-decoration: none;
 }
-span.rvts66
+span.rvts67
 {
  font-size: 12pt;
  font-style: italic;
  font-weight: bold;
  color: #ee0000;
 }
-span.rvts67
+span.rvts68
 {
  font-size: 11pt;
  background-color: #00ffff;
 }
-span.rvts68
+span.rvts69
 {
  font-size: 11pt;
  font-weight: bold;
  color: #c00000;
 }
-span.rvts69
+span.rvts70
 {
  font-size: 11pt;
  font-style: italic;
  font-weight: bold;
 }
-span.rvts70
+span.rvts71
 {
  font-size: 11pt;
  font-style: italic;
 }
-span.rvts71
+span.rvts72
 {
  font-size: 11pt;
  color: #000000;
 }
-span.rvts72
+span.rvts73
 {
  font-size: 12pt;
  font-style: italic;
  font-weight: bold;
  color: #c00000;
 }
-a.rvts73, span.rvts73
+a.rvts74, span.rvts74
 {
  font-weight: bold;
  color: #254162;
  text-decoration: none;
 }
-span.rvts74
+span.rvts75
 {
  text-decoration: underline;
 }
-a.rvts75, span.rvts75
+a.rvts76, span.rvts76
 {
  font-weight: bold;
  color: #0000ff;
  text-decoration: underline;
-}
-span.rvts76
-{
- font-size: 8pt;
 }
 span.rvts77
 {
@@ -534,55 +536,54 @@ span.rvts98
  font-weight: bold;
  text-decoration: underline;
 }
-span.rvts99
-{
- font-size: 12pt;
- font-style: italic;
-}
-a.rvts100, span.rvts100
+a.rvts99, span.rvts99
 {
  font-size: 11pt;
  color: #0000ff;
  text-decoration: none;
 }
-span.rvts101
+span.rvts100
 {
  font-size: 11pt;
  font-weight: bold;
  color: #0000ff;
 }
-a.rvts102, span.rvts102
+a.rvts101, span.rvts101
 {
  font-size: 11pt;
  font-weight: bold;
  color: #1f497d;
  text-decoration: none;
 }
-span.rvts103
+span.rvts102
 {
  font-size: 11pt;
+ font-family: 'Calibri';
+ font-weight: bold;
+}
+span.rvts103
+{
  color: #c00000;
 }
 span.rvts104
 {
  font-size: 11pt;
- font-family: 'Calibri';
- font-weight: bold;
-}
-span.rvts105
-{
  color: #c00000;
 }
-span.rvts106
+span.rvts105
 {
  font-size: 9pt;
  font-family: 'Calibri';
 }
-span.rvts107
+span.rvts106
 {
  font-size: 11pt;
  font-style: italic;
  font-weight: bold;
+}
+span.rvts107
+{
+ font-size: 8pt;
 }
 a.rvts108, span.rvts108
 {
@@ -689,14 +690,14 @@ span.rvts124
  font-weight: bold;
  background-color: #cdffcd;
 }
-span.rvts125
-{
- font-size: 11pt;
- text-decoration: underline;
-}
-a.rvts126, span.rvts126
+a.rvts125, span.rvts125
 {
  color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts126
+{
+ font-size: 11pt;
  text-decoration: underline;
 }
 a.rvts127, span.rvts127
@@ -727,36 +728,33 @@ span.rvts131
 }
 span.rvts132
 {
+ font-size: 12pt;
+}
+span.rvts133
+{
  font-size: 8pt;
  font-weight: bold;
 }
-span.rvts133
+span.rvts134
+{
+ font-size: 12pt;
+ font-style: italic;
+}
+span.rvts135
 {
  font-size: 11pt;
  color: #000000;
  text-decoration: underline;
 }
-span.rvts134
-{
- font-size: 11pt;
- background-color: #ffffff;
-}
-span.rvts135
-{
- font-size: 11pt;
- font-style: italic;
- background-color: #ffffff;
-}
 span.rvts136
 {
  font-size: 11pt;
- font-style: italic;
- font-weight: bold;
  background-color: #ffffff;
 }
 span.rvts137
 {
  font-size: 11pt;
+ font-style: italic;
  background-color: #ffffff;
 }
 span.rvts138
@@ -769,97 +767,101 @@ span.rvts138
 span.rvts139
 {
  font-size: 11pt;
- font-weight: bold;
  background-color: #ffffff;
 }
 span.rvts140
 {
  font-size: 11pt;
+ font-style: italic;
  font-weight: bold;
  background-color: #ffffff;
- text-decoration: underline;
 }
 span.rvts141
 {
  font-size: 11pt;
- color: #0000ff;
+ font-weight: bold;
+ background-color: #ffffff;
 }
 span.rvts142
 {
  font-size: 11pt;
  font-weight: bold;
- color: #0000ff;
+ background-color: #ffffff;
+ text-decoration: underline;
 }
 span.rvts143
+{
+ font-size: 11pt;
+ color: #0000ff;
+}
+span.rvts144
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts145
 {
  font-size: 7pt;
  vertical-align: super;
 }
-span.rvts144
+span.rvts146
 {
  font-size: 7pt;
  background-color: #ffffff;
  vertical-align: super;
 }
-span.rvts145
+span.rvts147
 {
  font-size: 8pt;
 }
-span.rvts146
+span.rvts148
 {
  font-size: 11pt;
  font-family: 'Lucida Grande';
  color: #000000;
 }
-span.rvts147
+span.rvts149
 {
  font-size: 13pt;
  font-weight: bold;
-}
-span.rvts148
-{
- font-size: 11pt;
- font-weight: bold;
- background-color: #cdffcd;
-}
-span.rvts149
-{
- font-size: 11pt;
- font-weight: bold;
- color: #002060;
 }
 span.rvts150
 {
  font-size: 11pt;
  font-weight: bold;
- color: #c00000;
+ background-color: #cdffcd;
 }
 span.rvts151
 {
  font-size: 11pt;
  font-weight: bold;
- text-decoration: underline;
+ color: #002060;
 }
 span.rvts152
 {
- font-size: 12pt;
- text-decoration: underline;
+ font-size: 11pt;
+ font-weight: bold;
+ color: #c00000;
 }
 span.rvts153
 {
  font-size: 11pt;
  font-weight: bold;
- color: #1f497d;
+ text-decoration: underline;
 }
 span.rvts154
 {
  font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ text-decoration: underline;
 }
 span.rvts155
 {
- font-size: 12pt;
+ font-size: 11pt;
  font-weight: bold;
- color: #ee0000;
+ color: #1f497d;
 }
 span.rvts156
 {
@@ -903,72 +905,71 @@ span.rvts161
  font-size: 11pt;
  color: #254162;
 }
-a.rvts162, span.rvts162
+span.rvts162
+{
+ font-size: 12pt;
+}
+a.rvts163, span.rvts163
 {
  font-size: 12pt;
  font-weight: bold;
  color: #254162;
  text-decoration: none;
 }
-span.rvts163
+span.rvts164
 {
  font-size: 11pt;
  color: #17385f;
 }
-span.rvts164
+span.rvts165
 {
  background-color: #ffff00;
 }
-span.rvts165
+span.rvts166
 {
  font-style: italic;
  font-weight: bold;
  background-color: #ffff00;
 }
-a.rvts166, span.rvts166
+a.rvts167, span.rvts167
 {
  font-size: 11pt;
  font-weight: bold;
  color: #0000ff;
  text-decoration: none;
 }
-span.rvts167
+span.rvts168
 {
  font-size: 8pt;
 }
-span.rvts168
+span.rvts169
 {
  font-size: 12pt;
 }
-span.rvts169
+span.rvts170
 {
  font-size: 12pt;
  font-style: italic;
  font-weight: bold;
  background-color: #ccffcc;
 }
-span.rvts170
+span.rvts171
 {
  font-weight: bold;
  color: #0000ff;
  text-decoration: underline;
 }
-span.rvts171
+span.rvts172
 {
  color: #0000ff;
 }
-span.rvts172
+span.rvts173
 {
  color: #00b0f0;
 }
-span.rvts173
-{
- font-size: 8pt;
- font-weight: bold;
-}
 span.rvts174
 {
- font-size: 12pt;
+ font-size: 8pt;
  font-weight: bold;
 }
 span.rvts175
@@ -1033,15 +1034,14 @@ span.rvts184
 }
 span.rvts185
 {
- font-size: 12pt;
- font-style: italic;
+ font-size: 16pt;
  font-weight: bold;
- color: #000000;
 }
 span.rvts186
 {
- font-size: 16pt;
+ font-size: 13pt;
  font-weight: bold;
+ text-transform: uppercase;
 }
 a.rvts187, span.rvts187
 {
@@ -1213,13 +1213,13 @@ a.rvts214, span.rvts214
 span.rvts215
 {
  font-size: 11pt;
- color: #c00000;
+ font-family: 'Calibri';
+ font-weight: bold;
 }
 span.rvts216
 {
  font-size: 11pt;
- font-family: 'Calibri';
- font-weight: bold;
+ color: #c00000;
 }
 span.rvts217
 {
@@ -1262,47 +1262,51 @@ a.rvts222, span.rvts222
 }
 span.rvts223
 {
+ font-size: 12pt;
+}
+span.rvts224
+{
  font-size: 11pt;
  color: #000000;
  text-decoration: underline;
 }
-span.rvts224
+span.rvts225
 {
  font-size: 11pt;
  font-family: 'Lucida Grande';
  color: #000000;
 }
-span.rvts225
+span.rvts226
 {
  font-size: 11pt;
  font-weight: bold;
  background-color: #cdffcd;
 }
-span.rvts226
+span.rvts227
 {
  font-size: 11pt;
  font-weight: bold;
  color: #002060;
 }
-span.rvts227
+span.rvts228
 {
  font-size: 11pt;
  font-weight: bold;
  color: #1f497d;
 }
-span.rvts228
+span.rvts229
 {
  font-size: 11pt;
  font-style: italic;
  font-weight: bold;
  color: #254162;
 }
-span.rvts229
+span.rvts230
 {
  font-size: 11pt;
  color: #254162;
 }
-span.rvts230
+span.rvts231
 {
  font-size: 11pt;
  color: #17385f;
@@ -1336,11 +1340,7 @@ p,ul,ol /* Paragraph Style */
 }
 .rvps6
 {
- text-align: left;
- text-indent: 0px;
- break-after: avoid;
- padding: 0px 0px 0px 0px;
- margin: 16px 0px 4px 0px;
+ margin: 3px 0px 3px 0px;
 }
 .rvps7
 {
@@ -1402,22 +1402,26 @@ p,ul,ol /* Paragraph Style */
 }
 .rvps18
 {
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 16px 0px 4px 0px;
 }
 .rvps19
 {
- margin: 0px 0px 0px 24px;
 }
 .rvps20
+{
+ margin: 0px 0px 0px 24px;
+}
+.rvps21
 {
  text-indent: -24px;
  padding: 0px 0px 0px 24px;
 }
-.rvps21
-{
-}
 .rvps22
 {
- break-after: avoid;
 }
 .rvps23
 {
@@ -1425,14 +1429,15 @@ p,ul,ol /* Paragraph Style */
 }
 .rvps24
 {
- margin: 0px 0px 0px 31px;
+ margin: 8px 0px 0px 0px;
 }
 .rvps25
 {
+ break-after: avoid;
 }
 .rvps26
 {
- margin: 0px 0px 0px 72px;
+ margin: 0px 0px 0px 31px;
 }
 .rvps27
 {
@@ -1441,46 +1446,34 @@ p,ul,ol /* Paragraph Style */
 {
  text-indent: -24px;
  padding: 0px 0px 0px 24px;
- margin: 0px 0px 0px 72px;
 }
 .rvps29
 {
- margin: 0px 0px 0px 96px;
+ margin: 0px 0px 0px 72px;
 }
 .rvps30
 {
- text-align: left;
- text-indent: 0px;
- break-after: avoid;
- padding: 0px 0px 0px 0px;
- margin: 0px 0px 4px 0px;
 }
 .rvps31
 {
+ text-indent: -24px;
+ padding: 0px 0px 0px 24px;
+ margin: 0px 0px 0px 72px;
 }
 .rvps32
+{
+ margin: 0px 0px 0px 96px;
+}
+.rvps33
+{
+}
+.rvps34
 {
  break-inside: avoid;
  border-color: #000000;
  border-style: solid;
  border-width: 1px;
  padding: 1px 0px 1px 5px;
-}
-.rvps33
-{
- text-align: left;
- text-indent: 0px;
- padding: 0px 0px 0px 0px;
- margin: 16px 0px 4px 0px;
-}
-.rvps34
-{
- text-align: left;
- text-indent: 0px;
- break-inside: avoid;
- break-after: avoid;
- padding: 0px 0px 0px 0px;
- margin: 16px 0px 4px 0px;
 }
 .rvps35
 {
@@ -1489,7 +1482,11 @@ p,ul,ol /* Paragraph Style */
 }
 .rvps36
 {
- margin: 8px 0px 0px 0px;
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 4px 0px;
 }
 .rvps37
 {
@@ -1500,14 +1497,15 @@ p,ul,ol /* Paragraph Style */
 }
 .rvps39
 {
-}
-.rvps40
-{
  text-align: left;
  text-indent: 0px;
  break-after: avoid;
  padding: 0px 0px 0px 0px;
  margin: 16px 0px 4px 0px;
+}
+.rvps40
+{
+ margin: 0px 0px 8px 0px;
 }
 .rvps41
 {
@@ -1515,34 +1513,24 @@ p,ul,ol /* Paragraph Style */
 }
 .rvps42
 {
- margin: 0px 0px 8px 0px;
+ margin: 0px 0px 0px 73px;
 }
 .rvps43
 {
- margin: 0px 0px 0px 73px;
 }
 .rvps44
 {
+ margin: 0px 0px 5px 0px;
 }
 .rvps45
 {
- margin: 0px 0px 5px 0px;
+ margin: 0px 0px 0px 40px;
 }
 .rvps46
 {
- margin: 0px 0px 0px 40px;
+ margin: 8px 0px 0px 0px;
 }
 .rvps47
-{
- text-indent: -24px;
- padding: 0px 0px 0px 24px;
- margin: 8px 0px 0px 0px;
-}
-.rvps48
-{
- margin: 8px 0px 0px 0px;
-}
-.rvps49
 {
  text-align: left;
  text-indent: 0px;
@@ -1550,40 +1538,53 @@ p,ul,ol /* Paragraph Style */
  padding: 0px 0px 0px 0px;
  margin: 13px 0px 4px 0px;
 }
-.rvps50
+.rvps48
+{
+ text-indent: -24px;
+ padding: 0px 0px 0px 24px;
+ margin: 8px 0px 0px 0px;
+}
+.rvps49
 {
  margin: 0px 0px 0px 48px;
 }
-.rvps51
+.rvps50
 {
  margin: 0px 0px 0px 120px;
 }
-.rvps52
+.rvps51
 {
  margin: 0px 0px 0px 24px;
 }
-.rvps53
+.rvps52
 {
 }
-.rvps54
+.rvps53
 {
  text-align: center;
 }
-.rvps55
+.rvps54
 {
  margin: 5px 0px 0px 24px;
 }
-.rvps56
+.rvps55
 {
  margin: 0px 0px 0px 30px;
 }
-.rvps57
+.rvps56
 {
  text-indent: 48px;
  margin: 0px 0px 0px 96px;
 }
+.rvps57
+{
+}
 .rvps58
 {
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 8px 0px 4px 0px;
 }
 .rvps59
 {
@@ -1593,14 +1594,7 @@ p,ul,ol /* Paragraph Style */
  padding: 0px 0px 0px 0px;
  margin: 0px 0px 0px 0px;
 }
-.rvps60
-{
- text-align: left;
- text-indent: 0px;
- padding: 0px 0px 0px 0px;
- margin: 8px 0px 4px 0px;
-}
-.rvps61 /* Paragraph Style */
+.rvps60 /* Paragraph Style */
 {
  text-align: center;
  border-color: #c0c0c0;
@@ -1611,7 +1605,7 @@ p,ul,ol /* Paragraph Style */
  padding: 2px 0px 2px 0px;
  margin: 7px 0px 7px 0px;
 }
-.rvps62
+.rvps61
 {
  text-align: left;
  text-indent: 0px;
@@ -1620,13 +1614,13 @@ p,ul,ol /* Paragraph Style */
  background: #ffffff;
  padding: 0px 0px 0px 0px;
  margin: 16px 0px 4px 0px;
+}
+.rvps62
+{
+ background: #ffffff;
 }
 .rvps63
 {
- background: #ffffff;
-}
-.rvps64
-{
  text-align: left;
  text-indent: 0px;
  line-height: 1.10;
@@ -1635,12 +1629,12 @@ p,ul,ol /* Paragraph Style */
  padding: 0px 0px 0px 0px;
  margin: 16px 0px 4px 0px;
 }
-.rvps65
+.rvps64
 {
  background: #ffffff;
  margin: 16px 0px 0px 0px;
 }
-.rvps66
+.rvps65
 {
  background: #ffffff;
  margin: 0px 0px 0px 24px;
